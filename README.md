@@ -35,7 +35,7 @@ The day before, on Tuesday 8 December, Franck Albinet presents DSS4NAFA at the s
 ## Before the workshop
 
 1. Watch the [DSS4NAFA video](https://www.youtube.com/watch?v=Ut4GzjKabMc) (3.5 minutes).
-2. Ask the organisers for a login to the [DSS4NAFA demo instance](https://dss4nafa.edusoft.mk:3000/). You need it for the practice.
+2. Bring a laptop or a tablet. In the practice, you use the [DSS4NAFA demo instance](https://dss4nafa.edusoft.mk:3000/). We give you the login and password at the workshop.
 3. If you have time, read Chapter 3 of the [DSS4NAFA book](https://openknowledge.fao.org/3/ca6666en/CA6666EN.pdf).
 
 ## Take part
