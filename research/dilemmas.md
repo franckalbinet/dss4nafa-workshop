@@ -36,4 +36,4 @@ Responding to contamination of food and farmland means trading one harm against 
 
 ## Sources
 
-The sampling and restriction dilemmas come from the trufl design notes in [scoring-design.md](https://github.com/franckalbinet/trufl/blob/scoring-experiments/scoring-design.md). The remediation dilemmas come from Abrams (2023), see the [references](README.md#references). [open-questions.md](open-questions.md) lists the research questions behind them.
+The sampling and restriction dilemmas come from the trufl design notes in [scoring-design.md](https://github.com/franckalbinet/trufl/blob/scoring-experiments/scoring-design.md). The remediation dilemmas come from Abrams (2023), see the [references](../README.md#references). [open-questions.md](open-questions.md) lists the research questions behind them.

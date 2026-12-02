@@ -1,6 +1,6 @@
 # Open questions
 
-These questions come from ongoing research. Nothing here is decided. [dilemmas.md](dilemmas.md) gives the trade-offs behind them in a shorter form. We will discuss some of them during the workshop, in the questions and answers session after the break and in the final wrap-up. Before or after the workshop, tell us what you think, or what you would do differently, by [opening an issue](../../issues/new). Give the number of the question in the issue title.
+These questions come from ongoing research. Nothing here is decided. [dilemmas.md](dilemmas.md) gives the trade-offs behind them in a shorter form. Tell us what you think, or what you would do differently: during the workshop, by email to [dss4nafa.gurgle499@passinbox.com](mailto:dss4nafa.gurgle499@passinbox.com), or by [opening an issue](https://github.com/franckalbinet/dss4nafa-workshop/issues/new). Give the number of the question.
 
 ## Sampling and restriction decisions
 
@@ -19,7 +19,7 @@ The DSS4NAFA restriction dashboard restricts a unit when the share of its sample
 
 ## Remediation
 
-Source: Abrams (2023), see the [references](README.md#references).
+Source: Abrams (2023), see the [references](../README.md#references).
 
 Floris Abrams' PhD thesis builds a proof-of-concept spatial decision support system for the remediation of farmland contaminated with caesium-137 after a nuclear accident. The system answers where to remediate, how and when, with the farm parcel as the unit of decision. The research questions come from four dimensions: spatial, temporal, the type of criteria (on-site or off-site) and uncertainty. The case studies are the Maarkebeek catchment in Belgium (1,380 parcels) and the Niida catchment near Fukushima.
 
