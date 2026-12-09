@@ -2,6 +2,12 @@
 
 Try DSS4NAFA. Help us improve it.
 
+Scan this code to open this repository on your phone:
+
+<img src="qr-code.svg" alt="QR code for https://github.com/franckalbinet/dss4nafa-workshop" width="200">
+
+Or type this address: [tinyurl.com/dss4nafa-workshop](https://tinyurl.com/dss4nafa-workshop)
+
 DSS4NAFA is the Decision Support System for Nuclear Emergencies Affecting Food and Agriculture. This workshop is on Wednesday 9 December 2026, in Futaba, Fukushima. It is part of Theme 2, "Tools and Strategies for Monitoring and Remediation in Agriculture During Radiological Emergencies", of the International Symposium on Monitoring and Remediation of Radioactive Contamination in Food and Agriculture.
 
 ## Survey
@@ -71,6 +77,7 @@ The workshop follows the steps of a response. Each session covers one step:
     data/                  example input files for DSS4NAFA
     research/              our ongoing research: open questions and dilemmas
     about-dss4nafa.md      the problem DSS4NAFA solves, its modules, design and history
+    qr-code.svg            QR code that links to this repository
     survey.md              a copy of the survey
 
 ## Our ongoing research
